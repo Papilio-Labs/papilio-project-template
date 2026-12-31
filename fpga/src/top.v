@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 /**
  * Papilio RetroCade - Wishbone System Template
  * ESP32-S3 + Gowin FPGA

@@ -14,7 +14,7 @@ class UploadConfigTests(unittest.TestCase):
         ]
         uploader = next(spec for spec in specs if spec.name == "tool-papilio-upload")
         self.assertEqual(
-            uploader.uri, "git+https://github.com/Papilio-Labs/platform-gowin.git#v1.4.0"
+            uploader.uri, "git+https://github.com/Papilio-Labs/platform-gowin.git#v1.5.0"
         )
         self.assertEqual(
             uploader.uri, PackageSpec(config.get("env:fpga", "platform")).uri
